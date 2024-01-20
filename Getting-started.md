@@ -16,15 +16,6 @@ curl --remote-name-all https://raw.githubusercontent.com/Jomik/screeps-server/ma
 
 Paste your [Steam API key](https://steamcommunity.com/dev/apikey) into `.env`.
 
-### Configuration
-
-Edit `config.yml` to add mods and bots. Some mods also look there for configuration.
-We currently add the following mods, as default:
-
-- [screepsmod-auth](https://github.com/ScreepsMods/screepsmod-auth)
-- [screepsmod-admin-utils](https://github.com/ScreepsMods/screepsmod-admin-utils)
-- [screepsmod-mongo](https://github.com/ScreepsMods/screepsmod-mongo)
-
 ### Starting the server
 
 In your project run `docker compose up -d`.
