@@ -31,3 +31,8 @@ In your project run `docker compose up -d`.
 Run `docker compose logs screeps -f` to view and follow the logs for the screeps-server container.
 To stop following the logs, press `CTRL + C`.
 Assuming nothing went wrong, you should be able to connect to your server on `http://localhost:21025`.
+
+### Stopping the server
+In your project run `docker compose stop`. This will stop the containers, but not remove them, so starting is quicker again.
+
+To __fully__ wipe the server and its data, run `docker compose down -v`. This removes containers, networks and volumes.
