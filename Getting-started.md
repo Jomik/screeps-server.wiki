@@ -5,9 +5,9 @@ You can use [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ## Setup
 
-Download the [compose file](../docker-compose.yml), [envfile](../.env.sample), [configuration file](../config.yml) to your computer. You can put this in your Screeps project.
+Download the [compose file](https://github.com/Jomik/screeps-server/blob/38370ece78ab8f7fda7ea6f3f604c7dbef0b7a78/docker-compose.yml), [envfile](https://github.com/Jomik/screeps-server/blob/38370ece78ab8f7fda7ea6f3f604c7dbef0b7a78/.env.sample), [configuration file](https://github.com/Jomik/screeps-server/blob/38370ece78ab8f7fda7ea6f3f604c7dbef0b7a78/config.yml) to your computer. You can put this in your Screeps project.
 Copy `.env.sample` to `.env`, this can hold secrets for you, and should be ignored in git!
-You can also get the [package.json file](../package.json) because it has scripts set up for quick server administration. You'll need `npm` available for that, and this is only because of the `scripts` section in it, so running `npm install` is entirely unnecessary.
+You can also get the [package.json file](https://github.com/Jomik/screeps-server/blob/38370ece78ab8f7fda7ea6f3f604c7dbef0b7a78/package.json) because it has scripts set up for quick server administration. You'll need `npm` available for that, and this is only because of the `scripts` section in it, so running `npm install` is entirely unnecessary.
 
 You can use this command (in a shell) to do the above, in your current directory.
 
